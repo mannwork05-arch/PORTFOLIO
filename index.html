@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mann Thakur | Full-Stack Shopify Developer & Automation Specialist</title>
+    <meta name="description" content="Official Portfolio of Mann Thakur - Full-Stack Shopify App & Theme Developer, E-Commerce Growth & Automation Specialist (Klaviyo, Zapier, HubSpot).">
+    
+    <!-- Open Graph / LinkedIn Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mann Thakur | Shopify Developer & Automation Specialist">
+    <meta property="og:description" content="6+ Years Exp • 40+ Stores Built • Custom Shopify Apps, Liquid Themes & Marketing Automations">
+    <meta property="og:image" content="avatar.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Mouse Interactive Ambient Canvas Background -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Navigation Header (Clean Text Logo without brackets) -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-name">Mann</span><span class="logo-highlight">Thakur</span>
+                <span class="logo-badge">Shopify & Automation Pro</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#why-me" class="nav-link">Why Choose Me</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#automations" class="nav-link">Automations</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link btn-nav">Hire Mann</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Open Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <section class="hero" id="about">
+        <div class="hero-bg-glow glow-1"></div>
+        <div class="hero-bg-glow glow-2"></div>
+
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <div class="badge-pill">
+                    <span class="badge-dot"></span> Available for Shopify & Automation Projects
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Mann Thakur</span>
+                    <br>
+                    <span class="typing-container">
+                        <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </span>
+                </h1>
+                <p class="hero-subtitle">
+                    BCA Graduate & E-Commerce Developer with <strong>6+ Years of Field Experience</strong>. Expert in building <strong>Custom Shopify Apps</strong>, <strong>Sub-Second Liquid Themes</strong>, 40+ Stores, and High-ROI <strong>Marketing Automation Workflows</strong>.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#automations" class="btn btn-primary magnetic-btn">
+                        <span>View Automation Workflows</span>
+                        <i class="fa-solid fa-bolt"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mann-thakur-81772b41a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="btn btn-outline magnetic-btn">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>Connect on LinkedIn</span>
+                    </a>
+                </div>
+
+                <!-- Core Expertise Tags -->
+                <div class="hero-skills-tag">
+                    <span class="tag-title">Core Stack:</span>
+                    <span class="mini-tag"><i class="fa-brands fa-shopify"></i> Shopify Custom Apps & Liquid</span>
+                    <span class="mini-tag"><i class="fa-brands fa-wordpress"></i> WordPress & WooCommerce</span>
+                    <span class="mini-tag"><i class="fa-solid fa-envelope-open-text"></i> Klaviyo / Mailchimp</span>
+                    <span class="mini-tag"><i class="fa-solid fa-bolt"></i> Zapier / HubSpot</span>
+                    <span class="mini-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Framer & No-Code</span>
+                </div>
+            </div>
+
+            <!-- Hero Visual: 3D Avatar + Verified Capabilities Status Card -->
+            <div class="hero-visual-wrapper reveal">
+                <div class="avatar-3d-card float-anim">
+                    <div class="avatar-frame">
+                        <img src="avatar.jpg" alt="Mann Thakur 3D Avatar" class="avatar-img">
+                        <div class="avatar-glow-ring"></div>
+                        <div class="floating-badge badge-top-right">
+                            <i class="fa-brands fa-shopify"></i> 40+ Stores Built
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <i class="fa-solid fa-bolt"></i> Automation Pro
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-status-card glass-card">
+                    <div class="status-card-header">
+                        <span class="status-indicator"></span>
+                        <span class="status-title">Specialization Overview</span>
+                    </div>
+                    <div class="status-item-grid">
+                        <div class="status-pill-item">
+                            <div class="status-icon-box icon-emerald">
+                                <i class="fa-brands fa-shopify"></i>
+                            </div>
+                            <div class="status-text-info">
+                                <strong>Shopify Apps & Themes</strong>
+                                <span>Custom Liquid, Node.js & React</span>
+                            </div>
+                        </div>
+                        <div class="status-pill-item">
+                            <div class="status-icon-box icon-cyan">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div class="status-text-info">
+                                <strong>Marketing Automations</strong>
+                                <span>Klaviyo, Zapier, HubSpot & Brevo</span>
+                            </div>
+                        </div>
+                        <div class="status-pill-item">
+                            <div class="status-icon-box icon-purple">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="status-text-info">
+                                <strong>Education & Experience</strong>
+                                <span>BCA Graduate • 6+ Years Field Work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Banner (Updated to 6+ Years) -->
+    <section class="stats-banner">
+        <div class="container stats-grid">
+            <div class="stat-item reveal">
+                <h3 class="stat-number" data-target="6">6+</h3>
+                <p class="stat-label">Years Field Experience</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3 class="stat-number" data-target="40">40+</h3>
+                <p class="stat-label">Shopify & WordPress Stores</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3 class="stat-number" data-target="15">15+</h3>
+                <p class="stat-label">Automation & Marketing Tools</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3 class="stat-number" data-target="100">100%</h3>
+                <p class="stat-label">Client Satisfaction & Quality</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Mann Thakur / Value Proposition Grid -->
+    <section class="why-me-section" id="why-me">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Why Partner With Me</span>
+                <h2 class="section-title">The Advantage of Working With Mann Thakur</h2>
+                <p class="section-desc">Combining high-performance custom development with automated growth marketing to deliver measurable ROI.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3>Sub-Second Speed Guarantee</h3>
+                    <p>Optimized Liquid code engineered for 95+ PageSpeed Insights scores, ensuring fast loads and lower bounce rates for your store.</p>
+                </div>
+
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Clean Code & Zero App Bloat</h3>
+                    <p>Building private Shopify apps and custom Liquid sections natively so you don't rely on expensive, site-slowing third-party apps.</p>
+                </div>
+
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Conversion & Revenue Focused</h3>
+                    <p>Every checkout flow, Klaviyo email sequence, and cart upsell drawer is built with one clear goal: increasing store revenue.</p>
+                </div>
+
+                <div class="why-card glass-card reveal">
+                    <div class="why-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3>End-to-End Ecosystem Integration</h3>
+                    <p>Connecting your Shopify store with Zapier, HubSpot CRM, Instantly, Beehiiv, and Brevo into one seamless 24/7 automated engine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Interactive Automation Flows Section -->
+    <section class="automations-section" id="automations">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">How I Drive Revenue & Growth</span>
+                <h2 class="section-title">Interactive Automation Flows & Systems</h2>
+                <p class="section-desc">See step-by-step how I connect Shopify, Klaviyo, Zapier, HubSpot, and cold outreach engines to automate sales 24/7.</p>
+            </div>
+
+            <!-- Flow Selector Tabs -->
+            <div class="flow-tabs-wrapper reveal">
+                <button class="flow-tab-btn active" data-flow="cart-flow">
+                    <i class="fa-brands fa-shopify"></i> 1. Abandoned Cart Recovery Flow
+                </button>
+                <button class="flow-tab-btn" data-flow="lead-flow">
+                    <i class="fa-solid fa-bolt"></i> 2. Lead Gen & CRM Outreach Flow
+                </button>
+                <button class="flow-tab-btn" data-flow="newsletter-flow">
+                    <i class="fa-solid fa-paper-plane"></i> 3. Newsletter & Retention Flow
+                </button>
+            </div>
+
+            <!-- Interactive Diagram Box -->
+            <div class="flow-diagram-container glass-card reveal">
+                
+                <!-- Flow 1: Cart Recovery -->
+                <div class="flow-content active" id="cart-flow">
+                    <div class="flow-header">
+                        <h3><i class="fa-brands fa-shopify"></i> E-Commerce Abandoned Cart Recovery Engine</h3>
+                        <span class="flow-badge">+32% Revenue Recovery</span>
+                    </div>
+                    <p class="flow-intro">When a customer leaves items in their Shopify cart, this automated multi-touch workflow triggers across SMS, Email, and Dynamic Discounts.</p>
+                    
+                    <div class="flow-stepper-grid">
+                        <div class="flow-step-card step-trigger">
+                            <div class="step-num">TRIGGER</div>
+                            <div class="step-icon"><i class="fa-brands fa-shopify"></i></div>
+                            <h4>Cart Abandoned</h4>
+                            <p>Customer leaves Shopify checkout with cart total &gt; $45.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 1</div>
+                            <div class="step-icon"><i class="fa-solid fa-clock"></i></div>
+                            <h4>15 Min Delay</h4>
+                            <p>Klaviyo listens to Shopify checkout webhook.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 2</div>
+                            <div class="step-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                            <h4>Personalized Email</h4>
+                            <p>Klaviyo sends dynamic cart items + 10% auto-applied discount.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card step-result">
+                            <div class="step-num">GOAL</div>
+                            <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <h4>Checkout Recovered</h4>
+                            <p>Customer completes order with automated SMS & Email sync.</p>
+                        </div>
+                    </div>
+
+                    <div class="flow-tools-row">
+                        <span class="flow-tool-tag"><i class="fa-brands fa-shopify"></i> Shopify API</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-envelope"></i> Klaviyo</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-bolt"></i> Zapier Webhooks</span>
+                    </div>
+                </div>
+
+                <!-- Flow 2: Lead Gen & CRM -->
+                <div class="flow-content" id="lead-flow">
+                    <div class="flow-header">
+                        <h3><i class="fa-solid fa-bolt"></i> Lead Capture, Zapier & HubSpot CRM Pipeline</h3>
+                        <span class="flow-badge">100% Automated Leads</span>
+                    </div>
+                    <p class="flow-intro">Automates incoming leads from Framer / Shopify contact forms directly into HubSpot CRM and triggers Instantly cold outreach sequences.</p>
+
+                    <div class="flow-stepper-grid">
+                        <div class="flow-step-card step-trigger">
+                            <div class="step-num">TRIGGER</div>
+                            <div class="step-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h4>Form Submitted</h4>
+                            <p>Lead submits quote request on Framer or Shopify store.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 1</div>
+                            <div class="step-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h4>Zapier Parse</h4>
+                            <p>Zapier validates lead data & routes to pipeline.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 2</div>
+                            <div class="step-icon"><i class="fa-solid fa-hubspot"></i></div>
+                            <h4>HubSpot CRM Sync</h4>
+                            <p>Creates deal stage & assigns sales rep automatically.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card step-result">
+                            <div class="step-num">STEP 3</div>
+                            <div class="step-icon"><i class="fa-solid fa-paperclip"></i></div>
+                            <h4>Instantly Outreach</h4>
+                            <p>Triggers personalized email follow-up sequence.</p>
+                        </div>
+                    </div>
+
+                    <div class="flow-tools-row">
+                        <span class="flow-tool-tag"><i class="fa-solid fa-cubes"></i> Framer / Shopify</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-bolt"></i> Zapier</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-hubspot"></i> HubSpot</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-paperclip"></i> Instantly</span>
+                    </div>
+                </div>
+
+                <!-- Flow 3: Newsletter & Retention -->
+                <div class="flow-content" id="newsletter-flow">
+                    <div class="flow-header">
+                        <h3><i class="fa-solid fa-paper-plane"></i> Newsletter Engine & Customer Retention Flow</h3>
+                        <span class="flow-badge">4.5x Higher Lifetime Value</span>
+                    </div>
+                    <p class="flow-intro">Converts one-time store buyers into loyal subscribers using Beehiiv, Substack, Brevo, MailerLite, and Mailchimp segmentation.</p>
+
+                    <div class="flow-stepper-grid">
+                        <div class="flow-step-card step-trigger">
+                            <div class="step-num">TRIGGER</div>
+                            <div class="step-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                            <h4>Order Delivered</h4>
+                            <p>Shopify order delivered -&gt; Customer added to VIP segment.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 1</div>
+                            <div class="step-icon"><i class="fa-solid fa-newspaper"></i></div>
+                            <h4>Beehiiv / Substack</h4>
+                            <p>Subscribes user to brand weekly newsletter engine.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card">
+                            <div class="step-num">STEP 2</div>
+                            <div class="step-icon"><i class="fa-solid fa-fire"></i></div>
+                            <h4>Brevo / MailerLite</h4>
+                            <p>Sends targeted VIP cross-sell & feedback campaign.</p>
+                        </div>
+                        <div class="flow-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+                        <div class="flow-step-card step-result">
+                            <div class="step-num">GOAL</div>
+                            <div class="step-icon"><i class="fa-solid fa-heart"></i></div>
+                            <h4>Repeat Purchaser</h4>
+                            <p>High LTV customer with automated referral reward.</p>
+                        </div>
+                    </div>
+
+                    <div class="flow-tools-row">
+                        <span class="flow-tool-tag"><i class="fa-solid fa-newspaper"></i> Beehiiv</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-envelope-open"></i> Substack</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-fire"></i> MailerLite</span>
+                        <span class="flow-tool-tag"><i class="fa-solid fa-paper-plane"></i> Brevo</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Technical Mastery</span>
+                <h2 class="section-title">Skills & Capabilities</h2>
+                <p class="section-desc">Extensive background in custom code architecture, Shopify app ecosystem, and growth automation tools.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card glass-card reveal tilt-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-shopify"></i>
+                    </div>
+                    <h3>Shopify & E-Commerce</h3>
+                    <p>End-to-end development of custom Shopify solutions, theme engineering, and API integrations.</p>
+                    <ul class="skill-list">
+                        <li><i class="fa-solid fa-check"></i> Custom Shopify Apps (Node.js / React / REST API)</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Theme Development (Liquid, Theme CLI)</li>
+                        <li><i class="fa-solid fa-check"></i> Speed Optimization & Sub-second Loads</li>
+                        <li><i class="fa-solid fa-check"></i> WordPress & WooCommerce Customization</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="skill-card glass-card reveal tilt-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+                    <h3>Email Marketing & Automations</h3>
+                    <p>Designing retention flows, lead funnels, and automated multi-channel marketing campaigns.</p>
+                    <ul class="skill-list">
+                        <li><i class="fa-solid fa-check"></i> Klaviyo & Mailchimp Automated Flows</li>
+                        <li><i class="fa-solid fa-check"></i> Zapier & HubSpot Workflow Automations</li>
+                        <li><i class="fa-solid fa-check"></i> Instantly, Brevo & MailerLite Outreach</li>
+                        <li><i class="fa-solid fa-check"></i> Beehiiv & Substack Newsletter Engine</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="skill-card glass-card reveal tilt-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Modern Web & No-Code Suite</h3>
+                    <p>Building high-performing landing pages, web tools, and workspace automations rapidly.</p>
+                    <ul class="skill-list">
+                        <li><i class="fa-solid fa-check"></i> Framer & Lovable Interactive Sites</li>
+                        <li><i class="fa-solid fa-check"></i> Replit & Notion Workspace Workflows</li>
+                        <li><i class="fa-solid fa-check"></i> HTML5, CSS3, JavaScript (ES6+), PHP</li>
+                        <li><i class="fa-solid fa-check"></i> Pixel-Perfect Responsive Layouts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">A-Level Portfolio</span>
+                <h2 class="section-title">Featured Projects & Case Studies</h2>
+                <p class="section-desc">Handpicked custom Shopify apps, high-converting Liquid themes, and automated growth funnels built by Mann Thakur.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="shopify">Shopify Apps & Themes</button>
+                <button class="filter-btn" data-filter="email">Email Automations</button>
+                <button class="filter-btn" data-filter="nocode">Framer & No-Code</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal tilt-card" data-category="shopify" data-project="1">
+                    <div class="project-img-wrapper">
+                        <div class="project-tag">Shopify Custom App</div>
+                        <div class="placeholder-img shopify-app-bg">
+                            <i class="fa-brands fa-shopify project-icon-lg"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Custom Shopify Inventory & Bundle App</h3>
+                        <p>Private custom app built for seamless inventory sync, multi-currency bundling rules, and real-time order processing across 40+ SKU stores.</p>
+                        <div class="project-tech">
+                            <span>Shopify REST API</span>
+                            <span>Node.js</span>
+                            <span>React</span>
+                            <span>Liquid</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link-btn view-modal-btn">View Details & Architecture <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal tilt-card" data-category="shopify" data-project="2">
+                    <div class="project-img-wrapper">
+                        <div class="project-tag">Custom Liquid Theme</div>
+                        <div class="placeholder-img theme-bg">
+                            <i class="fa-solid fa-code project-icon-lg"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>High-Converting Shopify Storefront</h3>
+                        <p>Engineered a custom Liquid theme focused on sub-second initial load speeds, sticky cart upsells, and custom section schema customizer blocks.</p>
+                        <div class="project-tech">
+                            <span>Shopify Liquid</span>
+                            <span>JavaScript ES6</span>
+                            <span>Speed 98/100</span>
+                            <span>WooCommerce</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link-btn view-modal-btn">View Details & Architecture <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal tilt-card" data-category="email" data-project="3">
+                    <div class="project-img-wrapper">
+                        <div class="project-tag">Marketing Automation</div>
+                        <div class="placeholder-img email-bg">
+                            <i class="fa-solid fa-envelope-circle-check project-icon-lg"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Klaviyo & Zapier E-Commerce Funnel</h3>
+                        <p>Architected automated welcome series, abandoned cart recovery sequences, post-purchase cross-sells, and Zapier-to-HubSpot CRM synchronizations.</p>
+                        <div class="project-tech">
+                            <span>Klaviyo</span>
+                            <span>Zapier</span>
+                            <span>HubSpot</span>
+                            <span>Brevo</span>
+                            <span>Instantly</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link-btn view-modal-btn">View Details & Architecture <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card reveal tilt-card" data-category="nocode" data-project="4">
+                    <div class="project-img-wrapper">
+                        <div class="project-tag">Framer & Lovable</div>
+                        <div class="placeholder-img framer-bg">
+                            <i class="fa-solid fa-bezier-curve project-icon-lg"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Interactive Framer Landing Page & Web App</h3>
+                        <p>High-converting interactive landing pages built with Framer, Lovable, and Replit integrated with Beehiiv and Substack newsletter systems.</p>
+                        <div class="project-tech">
+                            <span>Framer</span>
+                            <span>Lovable</span>
+                            <span>Beehiiv</span>
+                            <span>Substack</span>
+                            <span>Replit</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link-btn view-modal-btn">View Details & Architecture <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education (6+ Years Updated) -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Background</span>
+                <h2 class="section-title">Education & Career Journey</h2>
+            </div>
+
+            <div class="timeline">
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">6+ Years Field Work</span>
+                        <h3>Shopify & E-Commerce Developer</h3>
+                        <span class="timeline-company">Freelance / Agency Growth Partner</span>
+                        <p>Worked across <strong>40+ Shopify and WordPress stores</strong>. Engineered custom Liquid themes, built custom backend apps, and automated high-converting email flows with Klaviyo, Zapier, HubSpot, and Brevo.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Graduation Degree</span>
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <span class="timeline-company">Computer Science & Application Degree</span>
+                        <p>Specialized in computer programming, software engineering, web application development, databases, and algorithm design.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive E-Commerce ROI Estimator Widget -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="calculator-box glass-card reveal">
+                <div class="section-header">
+                    <span class="section-subtitle">Interactive Tool</span>
+                    <h2 class="section-title">Project & ROI Estimator</h2>
+                    <p class="section-desc">Select your store requirements to get an estimated timeline and optimization plan with Mann Thakur.</p>
+                </div>
+
+                <div class="calc-grid">
+                    <div class="calc-inputs">
+                        <!-- Custom Select 1: Project Type -->
+                        <div class="calc-group">
+                            <label><i class="fa-brands fa-shopify"></i> Project Type</label>
+                            <div class="custom-select-wrapper" id="custom-project-wrapper">
+                                <button type="button" class="custom-select-trigger" id="custom-project-trigger">
+                                    <span class="trigger-text"><i class="fa-brands fa-shopify"></i> Custom Shopify App Development</span>
+                                    <i class="fa-solid fa-chevron-down trigger-arrow"></i>
+                                </button>
+                                <div class="custom-options-menu" id="custom-project-menu">
+                                    <div class="custom-option active" data-value="custom-app" data-icon="fa-brands fa-shopify">
+                                        <i class="fa-brands fa-shopify"></i> Custom Shopify App Development
+                                    </div>
+                                    <div class="custom-option" data-value="custom-theme" data-icon="fa-solid fa-code">
+                                        <i class="fa-solid fa-code"></i> Custom Liquid Theme from Scratch
+                                    </div>
+                                    <div class="custom-option" data-value="speed-opt" data-icon="fa-solid fa-gauge-high">
+                                        <i class="fa-solid fa-gauge-high"></i> Store Speed & Conversion Optimization
+                                    </div>
+                                    <div class="custom-option" data-value="email-auto" data-icon="fa-solid fa-envelope-circle-check">
+                                        <i class="fa-solid fa-envelope-circle-check"></i> Email Automations (Klaviyo + Zapier)
+                                    </div>
+                                    <div class="custom-option" data-value="full-setup" data-icon="fa-solid fa-rocket">
+                                        <i class="fa-solid fa-rocket"></i> Full E-Commerce Store + Automation Stack
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Custom Select 2: Store Size -->
+                        <div class="calc-group">
+                            <label><i class="fa-solid fa-store"></i> Store Size / Catalog</label>
+                            <div class="custom-select-wrapper" id="custom-size-wrapper">
+                                <button type="button" class="custom-select-trigger" id="custom-size-trigger">
+                                    <span class="trigger-text"><i class="fa-solid fa-store"></i> 1 - 10 Products (Single/Niche Brand)</span>
+                                    <i class="fa-solid fa-chevron-down trigger-arrow"></i>
+                                </button>
+                                <div class="custom-options-menu" id="custom-size-menu">
+                                    <div class="custom-option active" data-value="small" data-icon="fa-solid fa-store">
+                                        <i class="fa-solid fa-store"></i> 1 - 10 Products (Single/Niche Brand)
+                                    </div>
+                                    <div class="custom-option" data-value="medium" data-icon="fa-solid fa-boxes-stacked">
+                                        <i class="fa-solid fa-boxes-stacked"></i> 10 - 50 Products (Growing Brand)
+                                    </div>
+                                    <div class="custom-option" data-value="large" data-icon="fa-solid fa-warehouse">
+                                        <i class="fa-solid fa-warehouse"></i> 50+ Products (Large Catalog)
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-result-card">
+                        <h3>Estimated Timeline</h3>
+                        <div class="result-number" id="calc-result-time">7 - 10 Days</div>
+                        <p class="result-note" id="calc-result-note">Includes Node.js/React backend, Shopify Webhooks, Polaris UI, and security setup.</p>
+                        <a href="#contact" class="btn btn-primary btn-calc-cta">
+                            <span>Discuss This Plan With Mann</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions Accordion -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Everything you need to know about working with Mann Thakur on Shopify & Automation projects.</p>
+            </div>
+
+            <div class="faq-accordion-wrapper reveal">
+                
+                <div class="faq-card glass-card">
+                    <div class="faq-question">
+                        <div class="faq-title">
+                            <i class="fa-regular fa-circle-question faq-q-icon"></i>
+                            <span>Do you build private custom Shopify apps from scratch?</span>
+                        </div>
+                        <div class="faq-icon-btn"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes! I develop private custom Shopify apps using Node.js, Express, React, Shopify GraphQL/REST Admin APIs, and Shopify Polaris UI. Whether you need automated inventory sync, custom bundle discounts, or specialized checkout logic, I build scalable custom backends.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card glass-card">
+                    <div class="faq-question">
+                        <div class="faq-title">
+                            <i class="fa-regular fa-circle-question faq-q-icon"></i>
+                            <span>Can you integrate Klaviyo with Zapier, HubSpot & Brevo?</span>
+                        </div>
+                        <div class="faq-icon-btn"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Absolutely. I set up multi-channel email marketing workflows. I configure Klaviyo for lifecycle cart recovery and post-purchase flows, Zapier webhooks to push leads into HubSpot CRM, and Brevo/MailerLite/Instantly for cold outreach and VIP newsletter engines.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card glass-card">
+                    <div class="faq-question">
+                        <div class="faq-title">
+                            <i class="fa-regular fa-circle-question faq-q-icon"></i>
+                            <span>How do you optimize Shopify store speed without breaking layout?</span>
+                        </div>
+                        <div class="faq-icon-btn"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            I clean up uninstalled app script leftovers, defer non-critical JS execution, compress images, and optimize raw Liquid code directly. This guarantees 90+ PageSpeed Insights scores on mobile and desktop without sacrificing visual features.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card glass-card">
+                    <div class="faq-question">
+                        <div class="faq-title">
+                            <i class="fa-regular fa-circle-question faq-q-icon"></i>
+                            <span>Will the storefront and email templates be 100% mobile responsive?</span>
+                        </div>
+                        <div class="faq-icon-btn"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes, 100%. All custom themes, Framer/Shopify landing pages, and email flow templates are tested across iOS, Android, tablets, and desktop displays for pixel-perfect user experience.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Ecosystem Badges -->
+    <section class="tools-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Ecosystem</span>
+                <h2 class="section-title">Tools & Software Ecosystem</h2>
+            </div>
+
+            <div class="tools-badge-grid reveal">
+                <div class="tool-pill"><i class="fa-brands fa-shopify"></i> Shopify</div>
+                <div class="tool-pill"><i class="fa-brands fa-wordpress"></i> WordPress</div>
+                <div class="tool-pill"><i class="fa-solid fa-code"></i> Custom Apps</div>
+                <div class="tool-pill"><i class="fa-solid fa-layer-group"></i> Liquid</div>
+                <div class="tool-pill"><i class="fa-solid fa-envelope"></i> Klaviyo</div>
+                <div class="tool-pill"><i class="fa-solid fa-paper-plane"></i> Mailchimp</div>
+                <div class="tool-pill"><i class="fa-solid fa-bolt"></i> Zapier</div>
+                <div class="tool-pill"><i class="fa-solid fa-hubspot"></i> HubSpot</div>
+                <div class="tool-pill"><i class="fa-solid fa-newspaper"></i> Beehiiv</div>
+                <div class="tool-pill"><i class="fa-solid fa-envelope-open"></i> Substack</div>
+                <div class="tool-pill"><i class="fa-solid fa-fire"></i> MailerLite</div>
+                <div class="tool-pill"><i class="fa-solid fa-paper-plane"></i> Brevo</div>
+                <div class="tool-pill"><i class="fa-solid fa-paperclip"></i> Instantly</div>
+                <div class="tool-pill"><i class="fa-solid fa-cubes"></i> Framer</div>
+                <div class="tool-pill"><i class="fa-solid fa-heart"></i> Lovable</div>
+                <div class="tool-pill"><i class="fa-solid fa-terminal"></i> Replit</div>
+                <div class="tool-pill"><i class="fa-solid fa-book"></i> Notion</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-box glass-card reveal">
+                <div class="contact-header">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Ready to work with Mann Thakur?</h2>
+                    <p>Need a custom Shopify theme, Shopify app, or automated marketing workflows? Connect directly on LinkedIn or send an email.</p>
+                </div>
+
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <i class="fa-brands fa-linkedin contact-icon"></i>
+                        <h4>LinkedIn Profile</h4>
+                        <p>Connect with Mann Thakur on LinkedIn</p>
+                        <a href="https://www.linkedin.com/in/mann-thakur-81772b41a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-action-btn">
+                            Visit LinkedIn Profile <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <i class="fa-solid fa-envelope contact-icon"></i>
+                        <h4>Email Address</h4>
+                        <p id="email-text-display">mann.work.05@gmail.com</p>
+                        <button class="contact-action-btn" id="copy-email-btn">
+                            <i class="fa-regular fa-copy"></i> Copy Email
+                        </button>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <i class="fa-solid fa-graduation-cap contact-icon"></i>
+                        <h4>Education & Qualification</h4>
+                        <p>BCA Graduate</p>
+                        <span class="contact-action-btn static-badge">
+                            Computer Science Degree
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-card glass-card">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; <span id="year"></span> Mann Thakur | Built for Shopify & E-Commerce Excellence.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/mann-thakur-81772b41a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:mann.work.05@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
